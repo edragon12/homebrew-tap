@@ -5,39 +5,39 @@
 # Lives in the tap repository: edragon12/homebrew-tap  ->  Formula/snuglai-scan.rb
 # Install with:  brew install edragon12/tap/snuglai-scan
 #
-# Checksums below are the SHA-256 values of the v0.2.10 release archives:
-#   (version is set to 0.2.10 below)
-#   7ef55ab9b2f1505e62809f85cf7992cf812ac8148b919b0beb90f25048cb2b1f        sha256 of snuglai-scan_VERSION_darwin-arm64.tar.gz  (from the release SHA256SUMS)
-#   8ce79cb090f27f655bab2e32a8196b78ac575f89c27e86e43d3b9f165f11b0ce        sha256 of snuglai-scan_VERSION_darwin-amd64.tar.gz
-#   eb02c5457a570f38862a891571ac495a86414093553b32b52c19165fe83f308c         sha256 of snuglai-scan_VERSION_linux-arm64.tar.gz
-#   b202f696e672b43672cb50d9b0ab62a957051cf36f542fca6867abd7156d3956         sha256 of snuglai-scan_VERSION_linux-amd64.tar.gz
-# They are filled in from the v0.2.10 release SHA256SUMS.
+# Checksums below are the SHA-256 values of the v0.3.0 release archives:
+#   (version is set to 0.3.0 below)
+#   a7dadc31be68546e93540926ecaba3f30c9f7d705bfe4b5622fa2c427e250427        sha256 of snuglai-scan_VERSION_darwin-arm64.tar.gz  (from the release SHA256SUMS)
+#   bb2b25ec20d8e92995c639e37a865b74d61bcfeaa719e3f94ec5d2dc6d33d28a        sha256 of snuglai-scan_VERSION_darwin-amd64.tar.gz
+#   fcb8a0cd76beb9e6ef7aff20c1964fa719d9478e71c6ecb94521f16aa609d389         sha256 of snuglai-scan_VERSION_linux-arm64.tar.gz
+#   c2a7d5d3b449ff92b36318489b334d9871a6cdfd520a7b06c7daaf2324a0c480         sha256 of snuglai-scan_VERSION_linux-amd64.tar.gz
+# They are filled in from the v0.3.0 release SHA256SUMS.
 # This copy lives in the scanner repo for reference; the tap repo edragon12/homebrew-tap serves it.
 class SnuglaiScan < Formula
   desc "Read-only, local AI risk scanner behind the Snuglai AI Risk Audit"
   homepage "https://snuglai.com/ai-risk-audit.html"
-  version "0.2.10"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/edragon12/snuglai-scan/releases/download/v#{version}/snuglai-scan_#{version}_darwin-arm64.tar.gz"
-      sha256 "7ef55ab9b2f1505e62809f85cf7992cf812ac8148b919b0beb90f25048cb2b1f"
+      sha256 "a7dadc31be68546e93540926ecaba3f30c9f7d705bfe4b5622fa2c427e250427"
     end
     on_intel do
       url "https://github.com/edragon12/snuglai-scan/releases/download/v#{version}/snuglai-scan_#{version}_darwin-amd64.tar.gz"
-      sha256 "8ce79cb090f27f655bab2e32a8196b78ac575f89c27e86e43d3b9f165f11b0ce"
+      sha256 "bb2b25ec20d8e92995c639e37a865b74d61bcfeaa719e3f94ec5d2dc6d33d28a"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/edragon12/snuglai-scan/releases/download/v#{version}/snuglai-scan_#{version}_linux-arm64.tar.gz"
-      sha256 "eb02c5457a570f38862a891571ac495a86414093553b32b52c19165fe83f308c"
+      sha256 "fcb8a0cd76beb9e6ef7aff20c1964fa719d9478e71c6ecb94521f16aa609d389"
     end
     on_intel do
       url "https://github.com/edragon12/snuglai-scan/releases/download/v#{version}/snuglai-scan_#{version}_linux-amd64.tar.gz"
-      sha256 "b202f696e672b43672cb50d9b0ab62a957051cf36f542fca6867abd7156d3956"
+      sha256 "c2a7d5d3b449ff92b36318489b334d9871a6cdfd520a7b06c7daaf2324a0c480"
     end
   end
 
